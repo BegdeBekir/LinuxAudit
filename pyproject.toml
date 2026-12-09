@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "linuxaudit"
+version = "1.0.0"
+description = "Log in with an audit account and find the ways from that account to root — and the host-level weaknesses — with one read-only script and no agent."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "linux", "privilege-escalation", "credentialed-scan", "ssh", "hardening"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/LinuxAudit"
+Issues = "https://github.com/BegdeBekir/LinuxAudit/issues"
+
+[project.scripts]
+linuxaudit = "linuxaudit.cli:main"
+
+[tool.setuptools]
+packages = ["linuxaudit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
