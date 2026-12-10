@@ -4,6 +4,10 @@
 
 **Log in with an audit account and find the ways from that account to root — and the host-level weaknesses — with one read-only script and no agent.**
 
+![LinuxAudit — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 LinuxAudit connects over SSH with an account you were given (password, keyboard-interactive, or a key through the
 system `ssh` client), runs one read-only shell script and judges the answers:
 
